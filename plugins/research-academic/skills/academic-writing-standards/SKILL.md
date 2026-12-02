@@ -386,8 +386,12 @@ phrasing or treat the article's topic-specific methods as universal standards.
 
 ### Document Structure
 
-- **One sentence per line** in markdown format
-- **Maximum 80 characters per line**
+- **Keep the line layout the source file already uses.** Do not reflow
+  existing prose to one sentence per line or to a fixed line length: a
+  manuscript written with one paragraph per line stays that way, and inline
+  R expressions are often longer than any line limit. Line layout does not
+  change the rendered document, and reflowing buries the real edits in the
+  diff. For a new file, one paragraph per line is the default.
 - **UK English** spelling (favour, colour, modelling, analyse)
 - No trailing whitespace
 - No spurious blank lines
@@ -514,6 +518,36 @@ opening so no two consecutive paragraphs begin the same way.
   "What they find is unlikely to be reassuring." State consequences
   and let the reader draw their own conclusion.
 
+### Headings
+
+Headings are noun phrases that name the content of the section. Check
+every heading in the document, including headings inside tables, panels
+and generated text, for the following patterns, and rewrite any that match.
+
+- **Clause headings** that start with "How", "What", "Why", "When" or
+  "Where", or that read as a sentence or a question: "How the exercise
+  runs", "What happened", "What the data test", "Why this matters".
+- **Gerund headings** that narrate an activity: "Reviewing the
+  pipelines", "Understanding the data", "Putting it together".
+- **A leading article**: "The pathogen", "The response", "The data
+  extract". Drop "The", "A" and "An" from the start of a heading unless
+  the phrase is a proper name.
+- **Headings with a colon and a tagline**: "Vaccination: a race against
+  time".
+
+```
+Avoid: "How the exercise runs"        Better: "Exercise format"
+Avoid: "What happened"                Better: "Transmission and intervention"
+Avoid: "What the data test"           Better: "Data features and practices"
+Avoid: "Reviewing the pipelines"      Better: "Review criteria"
+Avoid: "The data after cleaning"      Better: "Data after cleaning"
+```
+
+Use the conventional heading where one exists (Methods, Results,
+Limitations, Study population) in place of an invented one. The same
+rule applies to labels in tables and figures, such as row groups and
+column headers.
+
 ### Register Consistency
 
 - **Measured over dramatic.** Prefer "may need re-examination" over
@@ -610,9 +644,10 @@ When reviewing academic writing, structure feedback as:
    - Active voice conversions
    - Simplified sentence structures
    - Removed unnecessary qualifiers
+   - Headings and table labels that are clauses, gerunds or start with
+     an article (list every heading and check each one)
 
 4. **Formatting Issues**
-   - Line length violations
    - Formatting inconsistencies
    - Spelling (UK vs US English)
 
