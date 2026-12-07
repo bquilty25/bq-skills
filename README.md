@@ -107,8 +107,8 @@ and are not tracked here.
 
 | Plugin | Skills | Description |
 |---|---|---|
-| `personal` | 6 | Own skills: writing, diagrams, Quarto reports and decks, refactoring |
-| `research-academic` | 9 | Paper analysis, literature search, preprints, grants, minutes, analysis critique |
+| `personal` | 7 | Own skills: writing, diagrams, Quarto reports and decks, refactoring, learning while working |
+| `research-academic` | 11 | Paper analysis, literature search, preprints, grants, minutes, analysis critique |
 | `lang-r` | 2 | R package development; parallel analysis runs |
 | `lang-julia` | 1 | Julia package development (SciML standards) |
 | `lang-stan` | 1 | Stan probabilistic programming (cmdstanr) |
@@ -120,7 +120,7 @@ and are not tracked here.
 | `pi` | 1 | Delegate tasks to a local coding agent |
 | `claude-imported` | 26 | Skills imported from Posit, r-lib, Quarto, Shiny and others |
 
-**Total: 87 skills across 12 plugins**
+**Total: 90 skills across 12 plugins**
 
 ## All skills
 
@@ -134,6 +134,7 @@ and are not tracked here.
 | `/quarto-epi-report` | Build an epidemiological Quarto report: results script, standard HTML and Word formats, the few numbers each claim needs, captions that explain groups, fixed IMRaD structure, render checks |
 | `/quarto-epi-deck` | Build an Epicentre slide deck in Quarto: PowerPoint in the Epicentre template, reads the report's results, one finding per slide, figures and tables sized for slides, take-home, render checks |
 | `/refactor` | Refactor to project standards without changing behaviour |
+| `/learn-by-doing` | Do the work while the user learns the methods behind it: Claude writes all the code and explains the one or two methods that matter (what, why here, assumptions, alternatives), the user decides or predicts first, explains it back, and is asked again in later sessions from a learning log; `do`, `guided` and `deep` modes |
 
 ### research-academic
 
