@@ -134,7 +134,7 @@ and are not tracked here.
 | `/quarto-epi-report` | Build an epidemiological Quarto report: results script, standard HTML and Word formats, the few numbers each claim needs, captions that explain groups, fixed IMRaD structure, render checks |
 | `/quarto-epi-deck` | Build an Epicentre slide deck in Quarto: PowerPoint in the Epicentre template, reads the report's results, one finding per slide, figures and tables sized for slides, take-home, render checks |
 | `/refactor` | Refactor to project standards without changing behaviour |
-| `/learn-by-doing` | Do the work while the user learns the methods behind it: Claude writes all the code and explains the one or two methods that matter (what, why here, assumptions, alternatives), the user decides or predicts first, explains it back, and is asked again in later sessions from a learning log; `do`, `guided` and `deep` modes |
+| `/learn-by-doing` | Do the work while the user learns the methods behind it: Claude writes all the code and explains the one or two methods that matter (what, why here, assumptions, alternatives), the user decides or predicts first, explains it back, and is asked again in later sessions from a learning log; asks once for the user's academic and professional background, keeps it as a profile of named levels (e.g. bio undergrad, epi masters, modelling PhD) and re-pitches an explanation or question when the user names a level; `do`, `guided` and `deep` modes |
 
 ### research-academic
 
